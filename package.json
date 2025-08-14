@@ -9,6 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.85.2",
+    "@tanstack/react-query-devtools": "^5.85.3",
     "clsx": "^2.1.1",
     "jotai": "^2.13.1",
     "next": "15.4.6",
